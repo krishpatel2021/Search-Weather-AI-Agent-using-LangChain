@@ -5,7 +5,7 @@ import streamlit as st
 from dotenv import load_dotenv
 
 from langchain_google_genai import ChatGoogleGenerativeAI
-from langchain_tavily import TavilySearch
+from langchain_community.tools.tavily_search import TavilySearchResults
 from langchain_classic import hub
 from langchain_classic.agents import create_react_agent, AgentExecutor
 from langchain.tools import tool
@@ -41,7 +41,7 @@ st.markdown("Search + Weather AI Agent using LangChain")
 # ============================================
 
 # max_result -> latest news then how many max news it give
-search_tool = TavilySearch(max_results=2)
+search_tool = TavilySearchResults(max_results=2)
 
 # ============================================
 # WEATHER TOOL
