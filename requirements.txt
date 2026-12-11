@@ -1,31 +1,49 @@
 
-# LangChain core (legacy 0.1.x stack)
+# ==========================================
+# LangChain Core - Legacy 0.1.x
+# ==========================================
 langchain==0.1.16
 langchain-core==0.1.42
 langchain-community==0.0.32
 langchain-openai==0.1.3
 langchain-text-splitters==0.0.2
 
-# Google Gemini integration
+# ==========================================
+# Google Gemini Integration
+# ==========================================
 langchain-google-genai==0.0.11
+google-generativeai==0.4.1
 
-# Search tools
+# ==========================================
+# Search Tools
+# ==========================================
 duckduckgo-search==5.3.1b1
-tavily-python
+tavily-python==0.3.3
 
-# API and environment
+# ==========================================
+# API and Environment
+# ==========================================
 requests==2.31.0
-python-dotenv
+python-dotenv==1.0.1
 
+# ==========================================
 # LangChain Hub
+# ==========================================
 langchainhub==0.1.21
 
+# ==========================================
 # Application
-streamlit
+# ==========================================
+streamlit==1.32.2
 
-# Numerical dependencies
+# ==========================================
+# Numerical Dependencies
+# ==========================================
 numpy==1.26.4
 pandas==2.2.3
 
-# Build dependencies
-packaging==24.2
+# ==========================================
+# Build Dependencies
+# ==========================================
+packaging==23.2
+wheel==0.42.0
