@@ -108,9 +108,17 @@ agent = create_react_agent(
 # ============================================
 
 agent_executor = AgentExecutor(
-    agent = agent,
-    tools = tools,
-    verbose = True #output see in terminal
+    agent=agent,
+    tools=tools,
+    verbose=True,#output see in terminal
+    handle_parsing_errors=(
+        "Your response did not follow the required ReAct format. "
+        "Use Thought, Action, Action Input, Observation, "
+        "and Final Answer. If no tool is needed, provide "
+        "Final Answer directly."
+    ),
+    max_iterations=2,
+    max_execution_time=60
 )
 
 # ============================================
