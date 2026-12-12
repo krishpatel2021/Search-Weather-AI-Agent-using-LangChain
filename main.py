@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 
 from langchain_google_genai import ChatGoogleGenerativeAI
 # from langchain.tools import tool
-from langchain_tavily import TavilySearch
+from langchain_community.tools.tavily_search import TavilySearchResults
 
 # to get pre defined prompt
 from langchain_classic import hub
@@ -30,7 +30,7 @@ TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
 WEATHERSTACK_API_KEY = os.getenv("WEATHERSTACK_API_KEY")
 
 #max_result -> latest news then how many max news it give
-search_tool = TavilySearch(max_results=2)
+search_tool = TavilySearchResults(max_results=2)
 
 @tool
 def get_weather_data(city: str) -> str:
